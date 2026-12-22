@@ -120,8 +120,8 @@ window.RESADE_CONFIG = {
         { type: "", stay: { checkin: "2026-10-15", checkout: "2026-10-18" }, price: "€ 328",
           name: { it: "Casa del Borgo", en: "Casa del Borgo", de: "Casa del Borgo" },
           when: { it: "3 notti · Finalborgo", en: "3 nights · Finalborgo", de: "3 Nächte · Finalborgo" },
-          desc: { it: "Team e gruppi fino a 8 persone", en: "Teams & groups up to 8", de: "Teams & Gruppen bis 8" },
-          note: { it: "≈ € 41 a persona", en: "≈ €41 per person", de: "≈ 41 € pro Person" } }
+          desc: { it: "Team e gruppi fino a 7 persone", en: "Teams & groups up to 7", de: "Teams & Gruppen bis 7" },
+          note: { it: "≈ € 47 a persona", en: "≈ €47 per person", de: "≈ 47 € pro Person" } }
       ]
     },
     {

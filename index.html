@@ -145,6 +145,39 @@
       "containsPlace": [
         {
           "@type": "Accommodation",
+          "name": "Casa del Borgo (Finalborgo)",
+          "image": "https://www.resade.it/assets/img/casa-del-borgo.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 7
+          },
+          "numberOfRooms": 4
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Casa del Sole",
+          "image": "https://www.resade.it/assets/img/spiaggia.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 6
+          },
+          "numberOfRooms": 3
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Domitilla House",
+          "image": "https://www.resade.it/assets/img/finalborgo.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 6
+          },
+          "numberOfRooms": 4
+        },
+        {
+          "@type": "Accommodation",
           "name": "Monolocale",
           "image": "https://www.resade.it/assets/img/monolocale.jpg",
           "occupancy": {
@@ -277,7 +310,7 @@
           "name": "Che appartamenti ci sono e per quante persone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "27 appartamenti: monolocali (2–4 persone), mansarde al 4° piano con terrazzino (2–4), bilocali con camera separata (2–4) e trilocali con due camere (4–6)."
+            "text": "27 appartamenti: monolocali (2–4 persone), mansarde al 4° piano con terrazzino (2–4), bilocali con camera separata (2–4) e trilocali con due camere (4–6). In paese gestiamo anche tre case: Casa del Borgo a Finalborgo (fino a 7 persone), Casa del Sole in centro (fino a 6) e Domitilla House (fino a 6)."
           }
         },
         {
@@ -420,7 +453,7 @@
               </label>
               <label class="field">
                 <span><svg class="ic"><use href="#i-user"/></svg><span data-i18n="booking.adults">Adulti</span></span>
-                <select name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+                <select name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select>
               </label>
               <label class="field">
                 <span><svg class="ic"><use href="#i-user"/></svg><span data-i18n="booking.children">Bambini</span></span>
@@ -430,6 +463,9 @@
                 <span><svg class="ic"><use href="#i-home"/></svg><span data-i18n="booking.apt">Appartamento</span></span>
                 <select name="type">
                   <option value="" data-i18n="booking.any">Tutti gli appartamenti</option>
+                  <option value="borgo" data-i18n="apt.borgo.name">Casa del Borgo</option>
+                  <option value="sole" data-i18n="apt.sole.name">Casa del Sole</option>
+                  <option value="domitilla" data-i18n="apt.domitilla.name">Domitilla House</option>
                   <option value="monolocale" data-i18n="apt.studio.name">Monolocale</option>
                   <option value="mansarda" data-i18n="apt.attic.name">Mansarda</option>
                   <option value="bilocale" data-i18n="apt.two.name">Bilocale</option>
@@ -525,9 +561,51 @@
             <button type="button" data-guests="4" aria-pressed="false">4</button>
             <button type="button" data-guests="5" aria-pressed="false">5</button>
             <button type="button" data-guests="6" aria-pressed="false">6</button>
+            <button type="button" data-guests="7" aria-pressed="false">7</button>
           </div>
         </header>
 
+        <h3 class="cards__group" data-reveal data-i18n="apt.groupExt">Case in paese · gestite da Residenza Adelaide</h3>
+        <div class="cards cards--3">
+          <article class="card card--ext" data-max="7" data-reveal>
+            <div class="card__img" data-img="/assets/img/casa-del-borgo.jpg" role="img" aria-label="Casa del Borgo"><span class="card__badge" data-i18n="apt.fit">Perfetto per voi</span></div>
+            <div class="card__body">
+              <h3 data-i18n="apt.borgo.name">Casa del Borgo</h3>
+              <ul class="tags">
+                <li><svg class="ic"><use href="#i-user"/></svg><span data-i18n="apt.borgo.guests">Fino a 7 ospiti</span></li>
+                <li><svg class="ic"><use href="#i-bed"/></svg><span data-i18n="apt.borgo.rooms">3 camere · 1 bagno</span></li>
+              </ul>
+              <p data-i18n="apt.borgo.desc">Quadrilocale di 70 m² al 1° piano, nel cuore di Finalborgo, uno dei borghi medievali più belli d’Italia, a 15 minuti a piedi da Finale.</p>
+            </div>
+            <button class="btn btn--line card__btn" type="button" data-book="borgo"><span data-i18n="apt.cta">Vedi prezzi</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </article>
+          <article class="card card--ext" data-max="6" data-reveal>
+            <div class="card__img" data-img="/assets/img/spiaggia.jpg" role="img" aria-label="Casa del Sole"><span class="card__badge" data-i18n="apt.fit">Perfetto per voi</span><span class="card__hot card__hot--area" data-i18n="apt.area">Foto della zona</span></div>
+            <div class="card__body">
+              <h3 data-i18n="apt.sole.name">Casa del Sole</h3>
+              <ul class="tags">
+                <li><svg class="ic"><use href="#i-user"/></svg><span data-i18n="apt.sole.guests">Fino a 6 ospiti</span></li>
+                <li><svg class="ic"><use href="#i-bed"/></svg><span data-i18n="apt.sole.rooms">2 camere + soggiorno</span></li>
+              </ul>
+              <p data-i18n="apt.sole.desc">Trilocale nel centro storico di Finale Ligure, in Vico Chiuso Casanova, a circa 100 metri dal mare.</p>
+            </div>
+            <button class="btn btn--line card__btn" type="button" data-book="sole"><span data-i18n="apt.cta">Vedi prezzi</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </article>
+          <article class="card card--ext" data-max="6" data-reveal>
+            <div class="card__img" data-img="/assets/img/finalborgo.jpg" role="img" aria-label="Domitilla House"><span class="card__badge" data-i18n="apt.fit">Perfetto per voi</span><span class="card__hot card__hot--area" data-i18n="apt.area">Foto della zona</span></div>
+            <div class="card__body">
+              <h3 data-i18n="apt.domitilla.name">Domitilla House</h3>
+              <ul class="tags">
+                <li><svg class="ic"><use href="#i-user"/></svg><span data-i18n="apt.domitilla.guests">Fino a 6 ospiti</span></li>
+                <li><svg class="ic"><use href="#i-bed"/></svg><span data-i18n="apt.domitilla.rooms">3 camere · 1 bagno</span></li>
+              </ul>
+              <p data-i18n="apt.domitilla.desc">Casa di 110 m² con tre camere da letto in Via Nicolò Saccone, a pochi passi dal centro di Finale Ligure.</p>
+            </div>
+            <button class="btn btn--line card__btn" type="button" data-book="domitilla"><span data-i18n="apt.cta">Vedi prezzi</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </article>
+        </div>
+
+        <h3 class="cards__group" data-reveal data-i18n="apt.groupRes">In Residenza Adelaide · Via Brunenghi 87</h3>
         <div class="cards">
           <article class="card" data-max="4" data-reveal>
             <div class="card__img" data-img="/assets/img/monolocale.jpg" role="img" aria-label="Monolocale"><span class="card__badge" data-i18n="apt.fit">Perfetto per voi</span></div>
@@ -581,7 +659,7 @@
             <button class="btn btn--line card__btn" type="button" data-book="trilocale"><span data-i18n="apt.cta">Vedi prezzi</span><svg class="ic"><use href="#i-arrow"/></svg></button>
           </article>
         </div>
-        <p class="cards__note" data-i18n="apt.note">In tutti: cucina attrezzata, aria condizionata, Wi-Fi, TV e bagno privato.</p>
+        <p class="cards__note" data-i18n="apt.note">In tutti gli appartamenti della Residenza: cucina attrezzata, aria condizionata, Wi-Fi, TV e bagno privato.</p>
       </div>
     </section>
 
@@ -721,7 +799,7 @@
           <details><summary data-i18n="faq.q5">Posso portare la bici?</summary><p data-i18n="faq.a5">Certo! Il garage videosorvegliato è gratis e c'è anche un'officina. Se non hai la bici, la noleggi da noi.</p></details>
           <details><summary data-i18n="faq.q6">La tassa di soggiorno è inclusa?</summary><p data-i18n="faq.a6">No, si paga in struttura secondo le tariffe del Comune di Finale Ligure.</p></details>
           <details><summary data-i18n="faq.q7">Quanto dista la Residenza Adelaide dal mare?</summary><p data-i18n="faq.a7">Circa 400 metri: sono 5 minuti a piedi dalla spiaggia e dal lungomare di Finale Ligure.</p></details>
-          <details><summary data-i18n="faq.q8">Che appartamenti ci sono e per quante persone?</summary><p data-i18n="faq.a8">27 appartamenti: monolocali (2–4 persone), mansarde al 4° piano con terrazzino (2–4), bilocali con camera separata (2–4) e trilocali con due camere (4–6).</p></details>
+          <details><summary data-i18n="faq.q8">Che appartamenti ci sono e per quante persone?</summary><p data-i18n="faq.a8">27 appartamenti: monolocali (2–4 persone), mansarde al 4° piano con terrazzino (2–4), bilocali con camera separata (2–4) e trilocali con due camere (4–6). In paese gestiamo anche tre case: Casa del Borgo a Finalborgo (fino a 7 persone), Casa del Sole in centro (fino a 6) e Domitilla House (fino a 6).</p></details>
           <details><summary data-i18n="faq.q9">Cosa c'è negli appartamenti?</summary><p data-i18n="faq.a9">Tutti hanno cucina attrezzata, aria condizionata, Wi-Fi gratuito, TV e bagno privato. L'edificio ha l'ascensore ed è accessibile.</p></details>
           <details><summary data-i18n="faq.q10">Si possono noleggiare bici ed e-bike?</summary><p data-i18n="faq.a10">Sì, su richiesta e fino a esaurimento: city bike a 10 € al giorno, e-bike a 12 € al giorno. Per le bici degli ospiti c'è un garage videosorvegliato gratuito con officina Park Tool.</p></details>
           <details><summary data-i18n="faq.q11">Cosa si può visitare nei dintorni?</summary><p data-i18n="faq.a11">Finalborgo, uno dei Borghi più belli d'Italia, è a 10 minuti a piedi; Varigotti e la Baia dei Saraceni a 10 minuti in auto. Finale Ligure è una delle mete più famose d'Europa per mountain bike, arrampicata e trekking.</p></details>

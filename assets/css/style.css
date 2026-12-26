@@ -178,6 +178,10 @@ html, body { overflow-x: clip; }
 .card__badge, .card__hot { position: absolute; top: 12px; left: 12px; font-size: .75rem; font-weight: 700; padding: 6px 10px; border-radius: 999px; }
 .card__badge { background: #fff; color: var(--blue); display: none; }
 .card__hot { background: var(--navy); color: #fff; left: auto; right: 12px; }
+.card__hot--area { background: rgba(255,255,255,.88); color: var(--navy); font-weight: 600; }
+.cards--3 { grid-template-columns: repeat(3, 1fr); margin-bottom: 8px; }
+.cards__group { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin: 8px 0 14px; letter-spacing: .01em; }
+.cards + .cards__group { margin-top: 36px; }
 .card__body { padding: 18px 10px 8px; flex: 1; }
 .card__body h3 { font-size: 1.4rem; margin-bottom: 10px; }
 .card__body p { color: var(--muted); font-size: .92rem; margin: 12px 0 0; }

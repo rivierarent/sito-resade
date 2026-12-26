@@ -145,6 +145,39 @@
       "containsPlace": [
         {
           "@type": "Accommodation",
+          "name": "Casa del Borgo (Finalborgo)",
+          "image": "https://www.resade.it/assets/img/casa-del-borgo.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 7
+          },
+          "numberOfRooms": 4
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Casa del Sole",
+          "image": "https://www.resade.it/assets/img/spiaggia.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 6
+          },
+          "numberOfRooms": 3
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Domitilla House",
+          "image": "https://www.resade.it/assets/img/finalborgo.jpg",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 6
+          },
+          "numberOfRooms": 4
+        },
+        {
+          "@type": "Accommodation",
           "name": "Studio apartment",
           "image": "https://www.resade.it/assets/img/monolocale.jpg",
           "occupancy": {
@@ -277,7 +310,7 @@
           "name": "What apartments are there and how many guests do they sleep?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "27 apartments: studios (2–4 guests), 4th-floor attics with a terrace (2–4), one-bedroom apartments (2–4) and two-bedroom apartments (4–6)."
+            "text": "27 apartments: studios (2–4 guests), 4th-floor attics with a terrace (2–4), one-bedroom apartments (2–4) and two-bedroom apartments (4–6). In town we also manage three houses: Casa del Borgo in Finalborgo (up to 7 guests), Casa del Sole in the centre (up to 6) and Domitilla House (up to 6)."
           }
         },
         {
@@ -415,7 +448,7 @@
 </label>
 <label class="field">
 <span><svg class="ic"><use href="#i-user"></use></svg><span data-i18n="booking.adults">Adults</span></span>
-<select name="adults"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<select name="adults"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select>
 </label>
 <label class="field">
 <span><svg class="ic"><use href="#i-user"></use></svg><span data-i18n="booking.children">Children</span></span>
@@ -425,6 +458,9 @@
 <span><svg class="ic"><use href="#i-home"></use></svg><span data-i18n="booking.apt">Apartment</span></span>
 <select name="type">
 <option data-i18n="booking.any" value="">All apartments</option>
+<option data-i18n="apt.borgo.name" value="borgo">Casa del Borgo</option>
+<option data-i18n="apt.sole.name" value="sole">Casa del Sole</option>
+<option data-i18n="apt.domitilla.name" value="domitilla">Domitilla House</option>
 <option data-i18n="apt.studio.name" value="monolocale">Studio</option>
 <option data-i18n="apt.attic.name" value="mansarda">Attic studio</option>
 <option data-i18n="apt.two.name" value="bilocale">One-bedroom</option>
@@ -515,8 +551,49 @@
 <button aria-pressed="false" data-guests="4" type="button">4</button>
 <button aria-pressed="false" data-guests="5" type="button">5</button>
 <button aria-pressed="false" data-guests="6" type="button">6</button>
+<button aria-pressed="false" data-guests="7" type="button">7</button>
 </div>
 </header>
+<h3 class="cards__group" data-i18n="apt.groupExt" data-reveal="">Houses in town · managed by Residenza Adelaide</h3>
+<div class="cards cards--3">
+<article class="card card--ext" data-max="7" data-reveal="">
+<div aria-label="Casa del Borgo" class="card__img" data-img="/assets/img/casa-del-borgo.jpg" role="img"><span class="card__badge" data-i18n="apt.fit">Perfect for you</span></div>
+<div class="card__body">
+<h3 data-i18n="apt.borgo.name">Casa del Borgo</h3>
+<ul class="tags">
+<li><svg class="ic"><use href="#i-user"></use></svg><span data-i18n="apt.borgo.guests">Up to 7 guests</span></li>
+<li><svg class="ic"><use href="#i-bed"></use></svg><span data-i18n="apt.borgo.rooms">3 bedrooms · 1 bathroom</span></li>
+</ul>
+<p data-i18n="apt.borgo.desc">70 m² four-room flat on the 1st floor, in the heart of Finalborgo, one of Italy’s most beautiful medieval villages, a 15-minute walk from Finale.</p>
+</div>
+<button class="btn btn--line card__btn" data-book="borgo" type="button"><span data-i18n="apt.cta">See prices</span><svg class="ic"><use href="#i-arrow"></use></svg></button>
+</article>
+<article class="card card--ext" data-max="6" data-reveal="">
+<div aria-label="Casa del Sole" class="card__img" data-img="/assets/img/spiaggia.jpg" role="img"><span class="card__badge" data-i18n="apt.fit">Perfect for you</span><span class="card__hot card__hot--area" data-i18n="apt.area">Area photo</span></div>
+<div class="card__body">
+<h3 data-i18n="apt.sole.name">Casa del Sole</h3>
+<ul class="tags">
+<li><svg class="ic"><use href="#i-user"></use></svg><span data-i18n="apt.sole.guests">Up to 6 guests</span></li>
+<li><svg class="ic"><use href="#i-bed"></use></svg><span data-i18n="apt.sole.rooms">2 bedrooms + living</span></li>
+</ul>
+<p data-i18n="apt.sole.desc">Three-room flat in the old centre of Finale Ligure, on Vico Chiuso Casanova, about 100 metres from the sea.</p>
+</div>
+<button class="btn btn--line card__btn" data-book="sole" type="button"><span data-i18n="apt.cta">See prices</span><svg class="ic"><use href="#i-arrow"></use></svg></button>
+</article>
+<article class="card card--ext" data-max="6" data-reveal="">
+<div aria-label="Domitilla House" class="card__img" data-img="/assets/img/finalborgo.jpg" role="img"><span class="card__badge" data-i18n="apt.fit">Perfect for you</span><span class="card__hot card__hot--area" data-i18n="apt.area">Area photo</span></div>
+<div class="card__body">
+<h3 data-i18n="apt.domitilla.name">Domitilla House</h3>
+<ul class="tags">
+<li><svg class="ic"><use href="#i-user"></use></svg><span data-i18n="apt.domitilla.guests">Up to 6 guests</span></li>
+<li><svg class="ic"><use href="#i-bed"></use></svg><span data-i18n="apt.domitilla.rooms">3 bedrooms · 1 bathroom</span></li>
+</ul>
+<p data-i18n="apt.domitilla.desc">110 m² home with three bedrooms on Via Nicolò Saccone, a short walk from the centre of Finale Ligure.</p>
+</div>
+<button class="btn btn--line card__btn" data-book="domitilla" type="button"><span data-i18n="apt.cta">See prices</span><svg class="ic"><use href="#i-arrow"></use></svg></button>
+</article>
+</div>
+<h3 class="cards__group" data-i18n="apt.groupRes" data-reveal="">At Residenza Adelaide · Via Brunenghi 87</h3>
 <div class="cards">
 <article class="card" data-max="4" data-reveal="">
 <div aria-label="Studio apartment" class="card__img" data-img="/assets/img/monolocale.jpg" role="img"><span class="card__badge" data-i18n="apt.fit">Perfect for you</span></div>
@@ -567,7 +644,7 @@
 <button class="btn btn--line card__btn" data-book="trilocale" type="button"><span data-i18n="apt.cta">See prices</span><svg class="ic"><use href="#i-arrow"></use></svg></button>
 </article>
 </div>
-<p class="cards__note" data-i18n="apt.note">All include: equipped kitchen, air conditioning, Wi-Fi, TV and private bathroom.</p>
+<p class="cards__note" data-i18n="apt.note">All Residenza apartments include: equipped kitchen, air conditioning, Wi-Fi, TV and private bathroom.</p>
 </div>
 </section>
 <!-- SAVE 10% -->
@@ -701,7 +778,7 @@
 <details><summary data-i18n="faq.q5">Can I bring my bike?</summary><p data-i18n="faq.a5">Of course! The CCTV garage is free and there's a workshop too. No bike? Rent one from us.</p></details>
 <details><summary data-i18n="faq.q6">Is the tourist tax included?</summary><p data-i18n="faq.a6">No, it's paid on site according to the Finale Ligure municipal rates.</p></details>
 <details><summary data-i18n="faq.q7">How far is Residenza Adelaide from the sea?</summary><p data-i18n="faq.a7">About 400 metres: a 5-minute walk to the beach and the Finale Ligure seafront.</p></details>
-<details><summary data-i18n="faq.q8">What apartments are there and how many guests do they sleep?</summary><p data-i18n="faq.a8">27 apartments: studios (2–4 guests), 4th-floor attics with a terrace (2–4), one-bedroom apartments (2–4) and two-bedroom apartments (4–6).</p></details>
+<details><summary data-i18n="faq.q8">What apartments are there and how many guests do they sleep?</summary><p data-i18n="faq.a8">27 apartments: studios (2–4 guests), 4th-floor attics with a terrace (2–4), one-bedroom apartments (2–4) and two-bedroom apartments (4–6). In town we also manage three houses: Casa del Borgo in Finalborgo (up to 7 guests), Casa del Sole in the centre (up to 6) and Domitilla House (up to 6).</p></details>
 <details><summary data-i18n="faq.q9">What do the apartments include?</summary><p data-i18n="faq.a9">Every apartment has an equipped kitchen, air conditioning, free Wi-Fi, TV and a private bathroom. The building has a lift and is accessible.</p></details>
 <details><summary data-i18n="faq.q10">Can I rent a bike or an e-bike?</summary><p data-i18n="faq.a10">Yes, on request and while available: city bikes €10 a day, e-bikes €12 a day. Guests' own bikes go in a free CCTV garage with a Park Tool workshop.</p></details>
 <details><summary data-i18n="faq.q11">What is there to see nearby?</summary><p data-i18n="faq.a11">Finalborgo, one of the most beautiful villages in Italy, is a 10-minute walk away; Varigotti and the Baia dei Saraceni are 10 minutes by car. Finale Ligure is one of Europe's best-known destinations for mountain biking, climbing and hiking.</p></details>

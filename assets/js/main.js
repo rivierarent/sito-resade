@@ -245,19 +245,19 @@
 
   /* ---------------- Guests filter ---------------- */
 
-  var cards = $(".cards");
+  var cards = $$(".cards");
   $$("[data-guests]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var on = btn.getAttribute("aria-pressed") !== "true";
       $$("[data-guests]").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
       btn.setAttribute("aria-pressed", String(on));
       var n = on ? +btn.getAttribute("data-guests") : 0;
-      if (cards) cards.classList.toggle("is-filtered", n > 0);
+      cards.forEach(function (g) { g.classList.toggle("is-filtered", n > 0); });
       $$(".card[data-max]").forEach(function (c) {
         c.classList.toggle("is-fit", n > 0 && n <= +c.getAttribute("data-max"));
       });
       if (booking && n) {
-        booking.elements.adults.value = String(Math.min(n, 6));
+        booking.elements.adults.value = String(Math.min(n, 7));
         booking.elements.children.value = "0";
       }
     });

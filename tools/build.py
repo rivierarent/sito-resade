@@ -57,15 +57,18 @@ LANGS = {
 
 APARTMENTS = [
     # (chiave i18n del nome, immagine, ospiti min, max, camere)
+    ("apt.borgo", "casa-del-borgo.jpg", 1, 7, 4),
+    ("apt.sole", "spiaggia.jpg", 1, 6, 3),
+    ("apt.domitilla", "finalborgo.jpg", 1, 6, 4),
     ("apt.studio", "monolocale.jpg", 2, 4, 1),
     ("apt.attic", "mansarda.jpg", 2, 4, 1),
     ("apt.two", "bilocale.jpg", 2, 4, 2),
     ("apt.three", "trilocale.jpg", 4, 6, 3),
 ]
 APT_NAMES = {
-    "it": ["Monolocale", "Mansarda con terrazzino", "Bilocale", "Trilocale"],
-    "en": ["Studio apartment", "Attic with terrace", "One-bedroom apartment", "Two-bedroom apartment"],
-    "de": ["Studio", "Dachstudio mit Terrasse", "Zweizimmer-Apartment", "Dreizimmer-Apartment"],
+    "it": ["Casa del Borgo (Finalborgo)", "Casa del Sole", "Domitilla House", "Monolocale", "Mansarda con terrazzino", "Bilocale", "Trilocale"],
+    "en": ["Casa del Borgo (Finalborgo)", "Casa del Sole", "Domitilla House", "Studio apartment", "Attic with terrace", "One-bedroom apartment", "Two-bedroom apartment"],
+    "de": ["Casa del Borgo (Finalborgo)", "Casa del Sole", "Domitilla House", "Studio", "Dachstudio mit Terrasse", "Zweizimmer-Apartment", "Dreizimmer-Apartment"],
 }
 AMENITIES = {
     "it": ["Wi-Fi gratuito", "Aria condizionata", "Cucina in ogni appartamento", "Ascensore", "Accessibile",
